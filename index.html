@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIDTERM LAB-4 Marc Saydoven</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Personal Details</h1>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required />
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" />
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+
+        <p>Gender:</p>
+        <label><input type="radio" name="gender" value="male" /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+
+
+        <p>Interests:</p>
+        <label><input type="checkbox" name="interests" value="coding" /> Coding</label>
+        <label><input type="checkbox" name="interests" value="music" /> Web Developer</label>
+        <label><input type="checkbox" name="interests" value="sports" /> AI/ML</label><br>
+
+        <label for="country">Country:</label><br>
+        <select id="country" name="country">
+          <option value="">Select Option</option>
+          <option value="us">USA</option>
+          <option value="uk">Japan</option>
+          <option value="ca">Philippines</option>
+          <option value="ca">China</option>
+          <option value="ca">Taiwan</option>
+          <option value="ca">Canada</option>
+          <option value="ca">Russia</option>
+          <option value="ca">Singapore</option>
+          <option value="ca">North Korea</option>
+          <option value="ca">South Korea</option>
+          <option value="ca">England</option>
+          <option value="ca">Spain</option>
+        </select><br><br>
+
+        <label for="bio">Short Bio:</label><br>
+        <textarea id="bio" name="bio" rows="5" cols="100"></textarea>
+      </fieldset>
+
+      <button type="submit">Register</button>
+    </form>
+  </main>
+</body>
+</html>
